@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pushpalatha – Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #7b1fa2;
+      --secondary: #f3e5f5;
+      --text: #333;
+      --background: #fafafa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to right, #7b1fa2, #9c27b0);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #6a1b9a;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd6ff;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    .section h2 {
+      font-family: 'Playfair Display', serif;
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .bio-content {
+      font-size: 1.1rem;
+      text-align: justify;
+    }
+
+    .sub-section {
+      margin-top: 40px;
+    }
+
+    .sub-section h3 {
+      color: #6a1b9a;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      border-left: 4px solid #ce93d8;
+      padding-left: 10px;
+    }
+
+    .sub-section ul {
+      list-style: square;
+      margin-left: 30px;
+    }
+
+    footer {
+      background: #4a148c;
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      .section {
+        padding: 40px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Pushpalatha</h1>
+    <p>Dreamer • Learner • Creator</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#goals">Goals</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <div class="bio-content">
+      <p>
+        Hello! I’m <strong>Pushpalatha</strong> — passionate about lifelong learning, creativity, and growth. With a deep interest in [your field or background], I constantly seek new ways to challenge myself and contribute meaningfully.
+      </p>
+      <p>
+        I believe in embracing curiosity, working with purpose, and living with intention. Whether it's building ideas, sharing knowledge, or just exploring new paths, I bring dedication and joy to everything I do.
+      </p>
+    </div>
+
+    <!-- Sub-Sections -->
+
+    <div class="sub-section" id="achievements">
+      <h3>🌟 Achievements</h3>
+      <ul>
+        <li>Completed [Your Degree / Certification] with distinction</li>
+        <li>Led a community project that helped 200+ people</li>
+        <li>Recognized as [Award or title, e.g., “Top 10 Performers in XYZ”]</li>
+        <li>Built and launched 3 personal projects</li>
+      </ul>
+    </div>
+
+    <div class="sub-section" id="goals">
+      <h3>🎯 Goals</h3>
+      <ul>
+        <li>Master advanced skills in [e.g., Web Development / Data Science / Design]</li>
+        <li>Contribute to open-source or social-impact projects</li>
+        <li>Mentor or support young learners in my community</li>
+        <li>Start a passion project or personal brand</li>
+      </ul>
+    </div>
+
+    <div class="sub-section" id="hobbies">
+      <h3>🎨 Hobbies</h3>
+      <ul>
+        <li>Painting and sketching nature scenes</li>
+        <li>Reading fiction, biographies, and personal development books</li>
+        <li>Writing reflections and journaling</li>
+        <li>Exploring new tech tools and web design trends</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact">
+    &copy; 2025 Pushpalatha | Built with 💜 | Connect with me: your.email@example.com
+  </footer>
+
+</body>
+</html>
